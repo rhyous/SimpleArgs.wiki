@@ -4,10 +4,11 @@ This page will hold examples for you to use.
 
 ### File Parameter Example ###
 
-This parameter accepts a file. It uses SourceFile="filename.txt" or f="Filename.txt".
-It is required.
-It has a CustomValidation to make sure the file exists.
-It must be the first arg. (This might not be enforced in code yet and might still be a todo item)
+* This parameter accepts a file name/path. 
+* The example usage would be SourceFile="filename.txt" or f="Filename.txt".
+* It is required.
+* It has a CustomValidation to make sure the file exists.
+* If SourceFile= or f= are not provided, then it must be the first arg (SequenceId = 1). Sequence is only enforced if named parameters are not used. (This might not be enforced in code yet and might still be a todo item)
 
 ```
 new Argument
@@ -16,7 +17,7 @@ new Argument
     ShortName = "f",
     Description = "The file to search in. Must be first.",
     Example = @"myfile.txt",
-    SequenceId = 0,
+    SequenceId = 1,
     IsRequired = true,
     CustomValidation = (value) => File.Exists(value)
 }
