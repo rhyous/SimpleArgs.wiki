@@ -1,4 +1,6 @@
-This wiki will hold examples:
+## Examples ###
+
+This page will hold examples for you to use.
 
 ### File Parameter Example ###
 
@@ -18,4 +20,14 @@ new Argument
     IsRequired = true,
     CustomValidation = (value) => File.Exists(value)
 }
+```
+
+And you can get the value as follows:
+
+```
+ArgumentList.Instance.Args["SourceFile"].Value
+```
+or with the shortname
+```
+ArgumentList.Instance.Args["f"].Value
 ```
