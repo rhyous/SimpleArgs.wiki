@@ -26,9 +26,9 @@ new Argument
 And you can get the value as follows:
 
 ```
-ArgumentList.Instance.Args["SourceFile"].Value
+Args.Value("SourceFile")
 ```
 or with the shortname
 ```
-ArgumentList.Instance.Args["f"].Value
+Args.Value("f")
 ```
